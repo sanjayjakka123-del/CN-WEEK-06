@@ -46,21 +46,21 @@ def get_path(previous, destination):
 # Routers are represented by numbers:
 # 0 = A, 1 = B, 2 = C, 3 = D, 4 = E, 5 = F, 6 = G
 
-nodes = ["A", "B", "C", "D", "E", "F", "G"]
+nodes = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]
 
 # Each edge is represented as (source, destination, link cost).
 # Both directions are included because the links are bidirectional.
 edges = [
-    (0, 1, 4), (1, 0, 4),
-    (0, 2, 5), (2, 0, 5),
-    (1, 2, 1), (2, 1, 1),
-    (1, 3, 7), (3, 1, 7),
-    (2, 3, 3), (3, 2, 3),
-    (2, 4, 6), (4, 2, 6),
-    (3, 4, 2), (4, 3, 2),
+    (0, 3, 6), (4, 0, 7),
+    (0, 5, 7), (8, 0, 4),
+    (1, 2, 1), (4, 4, 6),
+    (9, 7, 5), (1, 8, 4),
+    (4, 7, 2), (4, 6, 7),
+    (3, 9, 1), (7, 9, 7),
+    (5, 8, 1), (1, 2, 3),
     (3, 5, 4), (5, 3, 4),
-    (4, 5, 1), (5, 4, 1),
-    (5, 6, 2), (6, 5, 2)
+    (3, 4, 9), (9, 8, 4),
+    (3, 1, 9), (1, 7, 6)
 ]
 
 print("DISTANCE VECTOR ROUTING - BELLMAN-FORD ALGORITHM")
